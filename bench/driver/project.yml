@@ -1,0 +1,26 @@
+# The gesture driver: a UI test bundle that plays the same touches on any installed app.
+# Generate the Xcode project with `xcodegen generate` in this folder.
+name: SwipeBench
+options:
+  bundleIdPrefix: dev.swipebench
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  SwipeBenchUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [SwipeBenchUITests]
+schemes:
+  SwipeBench:
+    build:
+      targets:
+        SwipeBenchUITests: [test]
+    test:
+      targets: [SwipeBenchUITests]

@@ -1,0 +1,1541 @@
+{
+  "refresh_ms": 16.666666666666668,
+  "sizes": {
+    "original": {
+      "app_mb": 14.006271362304688,
+      "executable_mb": 8.283821105957031,
+      "javascript_mb": 1.336277961730957
+    },
+    "port": {
+      "app_mb": 20.59289264678955,
+      "executable_mb": 20.55266571044922,
+      "javascript_mb": 0.038845062255859375
+    }
+  },
+  "summary": {
+    "drag": {
+      "original": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.566667,
+          "min": 0.5533330000000001,
+          "max": 0.5900000000000001
+        },
+        "launch_cpu_seconds": {
+          "median": 1.3890849166666666,
+          "min": 1.374674333333333,
+          "max": 1.3937057499999999
+        },
+        "launch_footprint_mb": {
+          "median": 91.22103881835938,
+          "min": 91.12728881835938,
+          "max": 91.37728881835938
+        },
+        "cpu_percent": {
+          "median": 13.672138130588072,
+          "min": 13.507277721866938,
+          "max": 13.966466531898869
+        },
+        "render_cpu_percent": {
+          "median": 12.75205197860996,
+          "min": 9.420842693361399,
+          "max": 15.63666854496686
+        },
+        "total_cpu_percent": {
+          "median": 26.424190109198033,
+          "min": 23.387309225260267,
+          "max": 29.143946266833797
+        },
+        "footprint_mb_max": {
+          "median": 109.73682403564453,
+          "min": 109.54934692382812,
+          "max": 109.90869903564453
+        },
+        "motion_fps": {
+          "median": 50.48597611774507,
+          "min": 47.18772826880935,
+          "max": 51.899085112281675
+        },
+        "frame_ms_p50": {
+          "median": 16.666666666666668,
+          "min": 16.666666666666668,
+          "max": 16.666666666666668
+        },
+        "frame_ms_p95": {
+          "median": 33.333333333333336,
+          "min": 30.749999999999982,
+          "max": 35.0
+        },
+        "frame_ms_p99": {
+          "median": 96.86666666666648,
+          "min": 36.41666666666671,
+          "max": 205.2999999999986
+        },
+        "frame_ms_max": {
+          "median": 230.0,
+          "min": 216.66666666666669,
+          "max": 250.0
+        },
+        "hitches": {
+          "median": 28.0,
+          "min": 20.0,
+          "max": 44.0
+        },
+        "hitch_ms_per_s": {
+          "median": 163.84337683976673,
+          "min": 131.96562240088718,
+          "max": 215.972729486243
+        }
+      },
+      "port": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.5916670000000002,
+          "min": 0.565,
+          "max": 1.418333
+        },
+        "launch_cpu_seconds": {
+          "median": 0.51337125,
+          "min": 0.5023237916666666,
+          "max": 0.5293719583333333
+        },
+        "launch_footprint_mb": {
+          "median": 18.205322265625,
+          "min": 18.049072265625,
+          "max": 18.299095153808594
+        },
+        "cpu_percent": {
+          "median": 3.9409676793930277,
+          "min": 3.9117936521471384,
+          "max": 4.151793567441645
+        },
+        "render_cpu_percent": {
+          "median": 13.618729033140095,
+          "min": 9.97076106016376,
+          "max": 16.50675850573884
+        },
+        "total_cpu_percent": {
+          "median": 17.770522600581742,
+          "min": 13.897769298407704,
+          "max": 20.44772618513187
+        },
+        "footprint_mb_max": {
+          "median": 29.783584594726562,
+          "min": 29.721107482910156,
+          "max": 29.892982482910156
+        },
+        "motion_fps": {
+          "median": 53.0786629806484,
+          "min": 51.2743628185907,
+          "max": 53.68821292775665
+        },
+        "frame_ms_p50": {
+          "median": 16.666666666666668,
+          "min": 16.666666666666668,
+          "max": 16.666666666666668
+        },
+        "frame_ms_p95": {
+          "median": 21.666666666666668,
+          "min": 20.0,
+          "max": 23.166666666666632
+        },
+        "frame_ms_p99": {
+          "median": 117.36666666666754,
+          "min": 72.40000000000086,
+          "max": 143.46666666666616
+        },
+        "frame_ms_max": {
+          "median": 246.66666666666669,
+          "min": 215.0,
+          "max": 250.0
+        },
+        "hitches": {
+          "median": 7.0,
+          "min": 6.0,
+          "max": 7.0
+        },
+        "hitch_ms_per_s": {
+          "median": 118.24410048211115,
+          "min": 109.25221799746515,
+          "max": 142.92853573213395
+        }
+      }
+    },
+    "idle": {
+      "original": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.56,
+          "min": 0.55,
+          "max": 0.578333
+        },
+        "launch_cpu_seconds": {
+          "median": 1.379571875,
+          "min": 1.3731713333333333,
+          "max": 1.3985094583333333
+        },
+        "launch_footprint_mb": {
+          "median": 91.37726593017578,
+          "min": 91.17416381835938,
+          "max": 91.59603881835938
+        },
+        "cpu_percent": {
+          "median": 0.6377098262340324,
+          "min": 0.14006595953576623,
+          "max": 0.861347107172017
+        },
+        "render_cpu_percent": {
+          "median": 0.03201921327572158,
+          "min": 0.016906378693170656,
+          "max": 0.04781885985348508
+        },
+        "total_cpu_percent": {
+          "median": 0.6855286860875175,
+          "min": 0.1569723382289369,
+          "max": 0.9088342515628918
+        },
+        "footprint_mb_max": {
+          "median": 102.53369903564453,
+          "min": 102.34619903564453,
+          "max": 102.65869903564453
+        },
+        "hitches": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "port": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.565,
+          "min": 0.55,
+          "max": 0.6000000000000001
+        },
+        "launch_cpu_seconds": {
+          "median": 0.50936925,
+          "min": 0.49370866666666663,
+          "max": 0.5235100833333333
+        },
+        "launch_footprint_mb": {
+          "median": 18.220947265625,
+          "min": 18.142822265625,
+          "max": 18.267845153808594
+        },
+        "cpu_percent": {
+          "median": 0.1576048911055282,
+          "min": 0.012041049778866008,
+          "max": 0.9307000178120506
+        },
+        "render_cpu_percent": {
+          "median": 0.0165145437219184,
+          "min": 0.008092242779539918,
+          "max": 0.03012553147668976
+        },
+        "total_cpu_percent": {
+          "median": 0.18263173954290854,
+          "min": 0.02603744369640594,
+          "max": 0.9608255492887403
+        },
+        "footprint_mb_max": {
+          "median": 28.971107482910156,
+          "min": 28.861732482910156,
+          "max": 29.111732482910156
+        },
+        "hitches": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      }
+    },
+    "scroll": {
+      "original": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.5833339999999998,
+          "min": 0.5516670000000001,
+          "max": 0.6066670000000001
+        },
+        "launch_cpu_seconds": {
+          "median": 1.3818786666666665,
+          "min": 1.3701372916666665,
+          "max": 1.4191347499999998
+        },
+        "launch_footprint_mb": {
+          "median": 91.22101593017578,
+          "min": 91.12728881835938,
+          "max": 92.01791381835938
+        },
+        "cpu_percent": {
+          "median": 18.57346391756818,
+          "min": 17.956269430214974,
+          "max": 19.176820945767954
+        },
+        "render_cpu_percent": {
+          "median": 13.707978975796898,
+          "min": 12.627130440694337,
+          "max": 13.895054751637991
+        },
+        "total_cpu_percent": {
+          "median": 32.40437715240292,
+          "min": 30.62205891044549,
+          "max": 32.88479992156485
+        },
+        "footprint_mb_max": {
+          "median": 105.73682403564453,
+          "min": 105.26807403564453,
+          "max": 105.90872192382812
+        },
+        "motion_fps": {
+          "median": 54.70452294486629,
+          "min": 54.271193771626294,
+          "max": 55.33566586485895
+        },
+        "frame_ms_p50": {
+          "median": 16.666666666666668,
+          "min": 16.666666666666668,
+          "max": 16.666666666666668
+        },
+        "frame_ms_p95": {
+          "median": 25.0,
+          "min": 23.333333333333336,
+          "max": 26.666666666666668
+        },
+        "frame_ms_p99": {
+          "median": 47.09999999999999,
+          "min": 38.86666666666694,
+          "max": 50.0
+        },
+        "frame_ms_max": {
+          "median": 246.66666666666669,
+          "min": 215.0,
+          "max": 250.0
+        },
+        "hitches": {
+          "median": 84.0,
+          "min": 75.0,
+          "max": 89.0
+        },
+        "hitch_ms_per_s": {
+          "median": 91.66941784967537,
+          "min": 80.8550185873606,
+          "max": 97.10207612456747
+        }
+      },
+      "port": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.5633329999999999,
+          "min": 0.5566660000000001,
+          "max": 0.6333329999999997
+        },
+        "launch_cpu_seconds": {
+          "median": 0.50692525,
+          "min": 0.49575899999999995,
+          "max": 0.5311300416666667
+        },
+        "launch_footprint_mb": {
+          "median": 18.205322265625,
+          "min": 18.080322265625,
+          "max": 18.330345153808594
+        },
+        "cpu_percent": {
+          "median": 6.032017238079363,
+          "min": 5.881271779766552,
+          "max": 6.221855661958783
+        },
+        "render_cpu_percent": {
+          "median": 12.632165194957363,
+          "min": 11.352510722551559,
+          "max": 12.796865724572202
+        },
+        "total_cpu_percent": {
+          "median": 18.664182433036725,
+          "min": 17.23378250231811,
+          "max": 18.957262412783713
+        },
+        "footprint_mb_max": {
+          "median": 35.705482482910156,
+          "min": 35.455482482910156,
+          "max": 35.76795959472656
+        },
+        "motion_fps": {
+          "median": 53.17850230757779,
+          "min": 53.03816323385896,
+          "max": 53.852164400687606
+        },
+        "frame_ms_p50": {
+          "median": 16.666666666666668,
+          "min": 16.666666666666668,
+          "max": 16.666666666666668
+        },
+        "frame_ms_p95": {
+          "median": 29.833333333333105,
+          "min": 29.416666666666437,
+          "max": 31.666666666666668
+        },
+        "frame_ms_p99": {
+          "median": 51.666666666666664,
+          "min": 50.0,
+          "max": 51.666666666666664
+        },
+        "frame_ms_max": {
+          "median": 250.0,
+          "min": 246.66666666666669,
+          "max": 250.0
+        },
+        "hitches": {
+          "median": 95.0,
+          "min": 94.0,
+          "max": 102.0
+        },
+        "hitch_ms_per_s": {
+          "median": 115.03151208376757,
+          "min": 104.86013439599937,
+          "max": 118.90698032770047
+        }
+      }
+    },
+    "swipe": {
+      "original": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.5783340000000001,
+          "min": 0.5533329999999999,
+          "max": 0.605
+        },
+        "launch_cpu_seconds": {
+          "median": 1.3985648333333331,
+          "min": 1.3705775833333331,
+          "max": 1.4043922083333331
+        },
+        "launch_footprint_mb": {
+          "median": 91.70543670654297,
+          "min": 91.36166381835938,
+          "max": 91.75228881835938
+        },
+        "cpu_percent": {
+          "median": 22.293836836021086,
+          "min": 21.973915784885726,
+          "max": 22.448607019880292
+        },
+        "render_cpu_percent": {
+          "median": 6.8620881787727095,
+          "min": 5.5458806666698575,
+          "max": 7.612104512383365
+        },
+        "total_cpu_percent": {
+          "median": 29.203674047559772,
+          "min": 27.868155819461293,
+          "max": 29.58602029726909
+        },
+        "footprint_mb_max": {
+          "median": 110.14309692382812,
+          "min": 110.04936981201172,
+          "max": 110.33057403564453
+        },
+        "motion_fps": {
+          "median": 52.28628230616302,
+          "min": 51.859196826970745,
+          "max": 53.47417065522364
+        },
+        "frame_ms_p50": {
+          "median": 16.666666666666668,
+          "min": 16.666666666666668,
+          "max": 16.666666666666668
+        },
+        "frame_ms_p95": {
+          "median": 22.916666666666668,
+          "min": 21.666666666666668,
+          "max": 30.0
+        },
+        "frame_ms_p99": {
+          "median": 85.0,
+          "min": 84.41666666666663,
+          "max": 85.0
+        },
+        "frame_ms_max": {
+          "median": 151.66666666666669,
+          "min": 100.0,
+          "max": 171.66666666666666
+        },
+        "hitches": {
+          "median": 22.0,
+          "min": 20.0,
+          "max": 28.0
+        },
+        "hitch_ms_per_s": {
+          "median": 129.05897945659376,
+          "min": 114.2102657204159,
+          "max": 141.1336969096017
+        }
+      },
+      "port": {
+        "runs": 5,
+        "launch_seconds": {
+          "median": 0.5966659999999999,
+          "min": 0.561666,
+          "max": 0.6166669999999999
+        },
+        "launch_cpu_seconds": {
+          "median": 0.5120012083333333,
+          "min": 0.5084089166666667,
+          "max": 0.5330016666666666
+        },
+        "launch_footprint_mb": {
+          "median": 18.158447265625,
+          "min": 18.080345153808594,
+          "max": 18.220970153808594
+        },
+        "cpu_percent": {
+          "median": 4.02079155290138,
+          "min": 3.953585190645078,
+          "max": 4.1747414392745394
+        },
+        "render_cpu_percent": {
+          "median": 7.166830636949928,
+          "min": 6.085247812101835,
+          "max": 8.580247924325613
+        },
+        "total_cpu_percent": {
+          "median": 11.120415827595007,
+          "min": 10.048274576053139,
+          "max": 12.639425997928527
+        },
+        "footprint_mb_max": {
+          "median": 30.642982482910156,
+          "min": 30.549232482910156,
+          "max": 30.736732482910156
+        },
+        "motion_fps": {
+          "median": 61.75166297117517,
+          "min": 60.382308845577214,
+          "max": 61.93044448577274
+        },
+        "frame_ms_p50": {
+          "median": 16.666666666666668,
+          "min": 16.666666666666668,
+          "max": 16.666666666666668
+        },
+        "frame_ms_p95": {
+          "median": 20.0,
+          "min": 20.0,
+          "max": 20.0
+        },
+        "frame_ms_p99": {
+          "median": 23.333333333333336,
+          "min": 21.666666666666668,
+          "max": 23.333333333333336
+        },
+        "frame_ms_max": {
+          "median": 35.0,
+          "min": 31.666666666666668,
+          "max": 35.0
+        },
+        "hitches": {
+          "median": 2.0,
+          "min": 1.0,
+          "max": 3.0
+        },
+        "hitch_ms_per_s": {
+          "median": 3.161614283057468,
+          "min": 2.0298948145414286,
+          "max": 5.221932114882507
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "folder": "00-drag-original",
+      "app": "original",
+      "scenario": "drag",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 131.32421875,
+      "cpu_busy": 0.46,
+      "launch_seconds": 0.565,
+      "launch_cpu_seconds": 1.3788961666666666,
+      "launch_footprint_mb": 91.37728881835938,
+      "cpu_percent": 13.966466531898869,
+      "render_cpu_percent": 9.420842693361399,
+      "total_cpu_percent": 23.387309225260267,
+      "footprint_mb_end": 109.90869903564453,
+      "footprint_mb_max": 109.90869903564453,
+      "frames_out_of_order": 0,
+      "frames": 323,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 33.333333333333336,
+      "frame_ms_p99": 205.2999999999986,
+      "frame_ms_max": 250.0,
+      "motion_fps": 47.18772826880935,
+      "hitches": 21,
+      "hitch_ms_per_s": 215.972729486243
+    },
+    {
+      "folder": "00-drag-port",
+      "app": "port",
+      "scenario": "drag",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 111.541015625,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.565,
+      "launch_cpu_seconds": 0.5023237916666666,
+      "launch_footprint_mb": 18.049072265625,
+      "cpu_percent": 3.927008238243945,
+      "render_cpu_percent": 9.97076106016376,
+      "total_cpu_percent": 13.897769298407704,
+      "footprint_mb_end": 29.705482482910156,
+      "footprint_mb_max": 29.721107482910156,
+      "frames_out_of_order": 0,
+      "frames": 352,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 21.666666666666668,
+      "frame_ms_p99": 117.36666666666754,
+      "frame_ms_max": 231.66666666666666,
+      "motion_fps": 53.0786629806484,
+      "hitches": 6,
+      "hitch_ms_per_s": 113.84770042724303
+    },
+    {
+      "folder": "00-idle-original",
+      "app": "original",
+      "scenario": "idle",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 94.01611328125,
+      "cpu_busy": 0.5,
+      "launch_seconds": 0.5566659999999999,
+      "launch_cpu_seconds": 1.3731713333333333,
+      "launch_footprint_mb": 91.37726593017578,
+      "cpu_percent": 0.22471050356128258,
+      "render_cpu_percent": 0.03201921327572158,
+      "total_cpu_percent": 0.2567297168370042,
+      "footprint_mb_end": 102.34619903564453,
+      "footprint_mb_max": 102.42432403564453,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "00-idle-port",
+      "app": "port",
+      "scenario": "idle",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 96.51220703125,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.565,
+      "launch_cpu_seconds": 0.5009118749999999,
+      "launch_footprint_mb": 18.220970153808594,
+      "cpu_percent": 0.1576048911055282,
+      "render_cpu_percent": 0.025026848437380345,
+      "total_cpu_percent": 0.18263173954290854,
+      "footprint_mb_end": 28.752357482910156,
+      "footprint_mb_max": 28.861732482910156,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "00-scroll-original",
+      "app": "original",
+      "scenario": "scroll",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 140.8984375,
+      "cpu_busy": 0.49,
+      "launch_seconds": 0.5883329999999998,
+      "launch_cpu_seconds": 1.3825786249999998,
+      "launch_footprint_mb": 91.17416381835938,
+      "cpu_percent": 19.176820945767954,
+      "render_cpu_percent": 13.707978975796898,
+      "total_cpu_percent": 32.88479992156485,
+      "footprint_mb_end": 104.48682403564453,
+      "footprint_mb_max": 105.26807403564453,
+      "frames_out_of_order": 0,
+      "frames": 1657,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 26.666666666666668,
+      "frame_ms_p99": 48.13333333333352,
+      "frame_ms_max": 238.33333333333334,
+      "motion_fps": 54.70452294486629,
+      "hitches": 89,
+      "hitch_ms_per_s": 91.66941784967537
+    },
+    {
+      "folder": "00-scroll-port",
+      "app": "port",
+      "scenario": "scroll",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 98.93212890625,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.5633329999999999,
+      "launch_cpu_seconds": 0.49899908333333326,
+      "launch_footprint_mb": 18.299072265625,
+      "cpu_percent": 6.094149661152245,
+      "render_cpu_percent": 12.047309655981305,
+      "total_cpu_percent": 18.14145931713355,
+      "footprint_mb_end": 33.54920959472656,
+      "footprint_mb_max": 35.76795959472656,
+      "frames_out_of_order": 0,
+      "frames": 1708,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 29.416666666666437,
+      "frame_ms_p99": 51.666666666666664,
+      "frame_ms_max": 246.66666666666669,
+      "motion_fps": 53.6516412753259,
+      "hitches": 95,
+      "hitch_ms_per_s": 110.09894769907336
+    },
+    {
+      "folder": "00-swipe-original",
+      "app": "original",
+      "scenario": "swipe",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 76.8642578125,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.573334,
+      "launch_cpu_seconds": 1.3985648333333331,
+      "launch_footprint_mb": 91.36166381835938,
+      "cpu_percent": 22.322275152791434,
+      "render_cpu_percent": 5.5458806666698575,
+      "total_cpu_percent": 27.868155819461293,
+      "footprint_mb_end": 109.50244903564453,
+      "footprint_mb_max": 110.14307403564453,
+      "frames_out_of_order": 0,
+      "frames": 540,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 21.749999999999925,
+      "frame_ms_p99": 85.0,
+      "frame_ms_max": 101.66666666666667,
+      "motion_fps": 53.47417065522364,
+      "hitches": 22,
+      "hitch_ms_per_s": 114.2102657204159
+    },
+    {
+      "folder": "00-swipe-port",
+      "app": "port",
+      "scenario": "swipe",
+      "run": 0,
+      "driver_status": 0,
+      "load_average": 98.2353515625,
+      "cpu_busy": 0.45,
+      "launch_seconds": 0.565,
+      "launch_cpu_seconds": 0.5104160416666667,
+      "launch_footprint_mb": 18.158447265625,
+      "cpu_percent": 3.9630267639513024,
+      "render_cpu_percent": 6.085247812101835,
+      "total_cpu_percent": 10.048274576053139,
+      "footprint_mb_end": 30.502357482910156,
+      "footprint_mb_max": 30.642982482910156,
+      "frames_out_of_order": 0,
+      "frames": 547,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 20.0,
+      "frame_ms_p99": 23.333333333333336,
+      "frame_ms_max": 35.0,
+      "motion_fps": 61.208504289444235,
+      "hitches": 3,
+      "hitch_ms_per_s": 5.221932114882507
+    },
+    {
+      "folder": "01-drag-original",
+      "app": "original",
+      "scenario": "drag",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 96.98193359375,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.5733329999999999,
+      "launch_cpu_seconds": 1.374674333333333,
+      "launch_footprint_mb": 91.12728881835938,
+      "cpu_percent": 13.860279631712054,
+      "render_cpu_percent": 10.5524468180156,
+      "total_cpu_percent": 24.412726449727653,
+      "footprint_mb_end": 109.53372192382812,
+      "footprint_mb_max": 109.54934692382812,
+      "frames_out_of_order": 0,
+      "frames": 303,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 35.0,
+      "frame_ms_p99": 43.26666666666673,
+      "frame_ms_max": 216.66666666666669,
+      "motion_fps": 50.48597611774507,
+      "hitches": 38,
+      "hitch_ms_per_s": 163.84337683976673
+    },
+    {
+      "folder": "01-drag-port",
+      "app": "port",
+      "scenario": "drag",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 84.72900390625,
+      "cpu_busy": 0.49,
+      "launch_seconds": 1.418333,
+      "launch_cpu_seconds": 0.5053785833333333,
+      "launch_footprint_mb": 18.299095153808594,
+      "cpu_percent": 3.9117936521471384,
+      "render_cpu_percent": 11.35668155400219,
+      "total_cpu_percent": 15.26847520614933,
+      "footprint_mb_end": 29.877357482910156,
+      "footprint_mb_max": 29.892982482910156,
+      "frames_out_of_order": 0,
+      "frames": 350,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 20.0,
+      "frame_ms_p99": 101.51666666666604,
+      "frame_ms_max": 215.0,
+      "motion_fps": 53.285968028419184,
+      "hitches": 7,
+      "hitch_ms_per_s": 118.24410048211115
+    },
+    {
+      "folder": "01-idle-original",
+      "app": "original",
+      "scenario": "idle",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 109.5654296875,
+      "cpu_busy": 0.46,
+      "launch_seconds": 0.5633329999999999,
+      "launch_cpu_seconds": 1.379571875,
+      "launch_footprint_mb": 91.56478881835938,
+      "cpu_percent": 0.14006595953576623,
+      "render_cpu_percent": 0.016906378693170656,
+      "total_cpu_percent": 0.1569723382289369,
+      "footprint_mb_end": 102.45557403564453,
+      "footprint_mb_max": 102.53369903564453,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "01-idle-port",
+      "app": "port",
+      "scenario": "idle",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 131.20458984375,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.5550000000000002,
+      "launch_cpu_seconds": 0.50936925,
+      "launch_footprint_mb": 18.142822265625,
+      "cpu_percent": 0.07925922471370399,
+      "render_cpu_percent": 0.008092242779539918,
+      "total_cpu_percent": 0.0873514674932439,
+      "footprint_mb_end": 28.830482482910156,
+      "footprint_mb_max": 28.971107482910156,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "01-scroll-original",
+      "app": "original",
+      "scenario": "scroll",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 110.982421875,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.5516670000000001,
+      "launch_cpu_seconds": 1.3818786666666665,
+      "launch_footprint_mb": 91.22101593017578,
+      "cpu_percent": 17.99492846975115,
+      "render_cpu_percent": 12.627130440694337,
+      "total_cpu_percent": 30.62205891044549,
+      "footprint_mb_end": 104.81494903564453,
+      "footprint_mb_max": 105.73682403564453,
+      "frames_out_of_order": 0,
+      "frames": 1687,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 26.166666666666366,
+      "frame_ms_p99": 42.599999999999156,
+      "frame_ms_max": 215.0,
+      "motion_fps": 55.33566586485895,
+      "hitches": 85,
+      "hitch_ms_per_s": 80.8550185873606
+    },
+    {
+      "folder": "01-scroll-port",
+      "app": "port",
+      "scenario": "scroll",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 112.7734375,
+      "cpu_busy": 0.49,
+      "launch_seconds": 0.5566660000000001,
+      "launch_cpu_seconds": 0.49575899999999995,
+      "launch_footprint_mb": 18.080322265625,
+      "cpu_percent": 5.881271779766552,
+      "render_cpu_percent": 11.352510722551559,
+      "total_cpu_percent": 17.23378250231811,
+      "footprint_mb_end": 33.299232482910156,
+      "footprint_mb_max": 35.580482482910156,
+      "frames_out_of_order": 0,
+      "frames": 1786,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 29.583333333333332,
+      "frame_ms_p99": 50.0,
+      "frame_ms_max": 250.0,
+      "motion_fps": 53.17850230757779,
+      "hitches": 94,
+      "hitch_ms_per_s": 115.03151208376757
+    },
+    {
+      "folder": "01-swipe-original",
+      "app": "original",
+      "scenario": "swipe",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 99.0546875,
+      "cpu_busy": 0.49,
+      "launch_seconds": 0.5533329999999999,
+      "launch_cpu_seconds": 1.3705775833333331,
+      "launch_footprint_mb": 91.37731170654297,
+      "cpu_percent": 22.293836836021086,
+      "render_cpu_percent": 6.195257353810686,
+      "total_cpu_percent": 28.48909418983177,
+      "footprint_mb_end": 109.50247192382812,
+      "footprint_mb_max": 110.14309692382812,
+      "frames_out_of_order": 8,
+      "frames": 523,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 30.0,
+      "frame_ms_p99": 85.0,
+      "frame_ms_max": 151.66666666666669,
+      "motion_fps": 51.859196826970745,
+      "hitches": 28,
+      "hitch_ms_per_s": 141.1336969096017
+    },
+    {
+      "folder": "01-swipe-port",
+      "app": "port",
+      "scenario": "swipe",
+      "run": 1,
+      "driver_status": 0,
+      "load_average": 105.45703125,
+      "cpu_busy": 0.49,
+      "launch_seconds": 0.561666,
+      "launch_cpu_seconds": 0.5084089166666667,
+      "launch_footprint_mb": 18.205322265625,
+      "cpu_percent": 4.02079155290138,
+      "render_cpu_percent": 6.5734312179294045,
+      "total_cpu_percent": 10.594222770830784,
+      "footprint_mb_end": 30.642982482910156,
+      "footprint_mb_max": 30.705482482910156,
+      "frames_out_of_order": 0,
+      "frames": 559,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 20.0,
+      "frame_ms_p99": 21.666666666666668,
+      "frame_ms_max": 35.0,
+      "motion_fps": 61.89333825429046,
+      "hitches": 1,
+      "hitch_ms_per_s": 2.0298948145414286
+    },
+    {
+      "folder": "02-drag-original",
+      "app": "original",
+      "scenario": "drag",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 80.53759765625,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.5533330000000001,
+      "launch_cpu_seconds": 1.3921130416666665,
+      "launch_footprint_mb": 91.22103881835938,
+      "cpu_percent": 13.672138130588072,
+      "render_cpu_percent": 12.75205197860996,
+      "total_cpu_percent": 26.424190109198033,
+      "footprint_mb_end": 109.73682403564453,
+      "footprint_mb_max": 109.73682403564453,
+      "frames_out_of_order": 0,
+      "frames": 312,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 30.749999999999982,
+      "frame_ms_p99": 96.86666666666648,
+      "frame_ms_max": 230.0,
+      "motion_fps": 51.899085112281675,
+      "hitches": 20,
+      "hitch_ms_per_s": 131.96562240088718
+    },
+    {
+      "folder": "02-drag-port",
+      "app": "port",
+      "scenario": "drag",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 93.54833984375,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.591666,
+      "launch_cpu_seconds": 0.5293719583333333,
+      "launch_footprint_mb": 18.205322265625,
+      "cpu_percent": 4.151793567441645,
+      "render_cpu_percent": 13.618729033140095,
+      "total_cpu_percent": 17.770522600581742,
+      "footprint_mb_end": 29.752357482910156,
+      "footprint_mb_max": 29.767982482910156,
+      "frames_out_of_order": 0,
+      "frames": 342,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 21.666666666666668,
+      "frame_ms_p99": 143.46666666666616,
+      "frame_ms_max": 246.66666666666669,
+      "motion_fps": 51.2743628185907,
+      "hitches": 7,
+      "hitch_ms_per_s": 142.92853573213395
+    },
+    {
+      "folder": "02-idle-original",
+      "app": "original",
+      "scenario": "idle",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 85.98828125,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.56,
+      "launch_cpu_seconds": 1.3762798333333333,
+      "launch_footprint_mb": 91.17416381835938,
+      "cpu_percent": 0.6377098262340324,
+      "render_cpu_percent": 0.04781885985348508,
+      "total_cpu_percent": 0.6855286860875175,
+      "footprint_mb_end": 102.20557403564453,
+      "footprint_mb_max": 102.34619903564453,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "02-idle-port",
+      "app": "port",
+      "scenario": "idle",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 85.81103515625,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.55,
+      "launch_cpu_seconds": 0.49370866666666663,
+      "launch_footprint_mb": 18.158470153808594,
+      "cpu_percent": 0.9307000178120506,
+      "render_cpu_percent": 0.03012553147668976,
+      "total_cpu_percent": 0.9608255492887403,
+      "footprint_mb_end": 28.736732482910156,
+      "footprint_mb_max": 29.111732482910156,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "02-scroll-original",
+      "app": "original",
+      "scenario": "scroll",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 82.58056640625,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.5666659999999999,
+      "launch_cpu_seconds": 1.3701372916666665,
+      "launch_footprint_mb": 91.47103881835938,
+      "cpu_percent": 18.719141386193765,
+      "render_cpu_percent": 13.895054751637991,
+      "total_cpu_percent": 32.614196137831755,
+      "footprint_mb_end": 105.09619903564453,
+      "footprint_mb_max": 105.90869903564453,
+      "frames_out_of_order": 0,
+      "frames": 1675,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 25.0,
+      "frame_ms_p99": 47.09999999999999,
+      "frame_ms_max": 250.0,
+      "motion_fps": 54.42140033573401,
+      "hitches": 79,
+      "hitch_ms_per_s": 94.81778307250772
+    },
+    {
+      "folder": "02-scroll-port",
+      "app": "port",
+      "scenario": "scroll",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 73.81005859375,
+      "cpu_busy": 0.5,
+      "launch_seconds": 0.5616670000000001,
+      "launch_cpu_seconds": 0.50692525,
+      "launch_footprint_mb": 18.189697265625,
+      "cpu_percent": 6.221855661958783,
+      "render_cpu_percent": 12.735406750824932,
+      "total_cpu_percent": 18.957262412783713,
+      "footprint_mb_end": 33.486732482910156,
+      "footprint_mb_max": 35.705482482910156,
+      "frames_out_of_order": 0,
+      "frames": 1723,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 29.833333333333105,
+      "frame_ms_p99": 51.666666666666664,
+      "frame_ms_max": 250.0,
+      "motion_fps": 53.852164400687606,
+      "hitches": 94,
+      "hitch_ms_per_s": 104.86013439599937
+    },
+    {
+      "folder": "02-swipe-original",
+      "app": "original",
+      "scenario": "swipe",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 103.29345703125,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.5783340000000001,
+      "launch_cpu_seconds": 1.4043922083333331,
+      "launch_footprint_mb": 91.72103881835938,
+      "cpu_percent": 22.448607019880292,
+      "render_cpu_percent": 6.8620881787727095,
+      "total_cpu_percent": 29.310695198653,
+      "footprint_mb_end": 109.39311981201172,
+      "footprint_mb_max": 110.04936981201172,
+      "frames_out_of_order": 0,
+      "frames": 536,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 21.666666666666668,
+      "frame_ms_p99": 84.41666666666663,
+      "frame_ms_max": 100.0,
+      "motion_fps": 53.25384997516145,
+      "hitches": 20,
+      "hitch_ms_per_s": 114.2573273720815
+    },
+    {
+      "folder": "02-swipe-port",
+      "app": "port",
+      "scenario": "swipe",
+      "run": 2,
+      "driver_status": 0,
+      "load_average": 85.673828125,
+      "cpu_busy": 0.46,
+      "launch_seconds": 0.5966659999999999,
+      "launch_cpu_seconds": 0.5120608333333333,
+      "launch_footprint_mb": 18.080345153808594,
+      "cpu_percent": 3.953585190645078,
+      "render_cpu_percent": 7.166830636949928,
+      "total_cpu_percent": 11.120415827595007,
+      "footprint_mb_end": 30.596107482910156,
+      "footprint_mb_max": 30.596107482910156,
+      "frames_out_of_order": 0,
+      "frames": 537,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 20.0,
+      "frame_ms_p99": 23.333333333333336,
+      "frame_ms_max": 35.0,
+      "motion_fps": 60.382308845577214,
+      "hitches": 1,
+      "hitch_ms_per_s": 2.061469265367317
+    },
+    {
+      "folder": "03-drag-original",
+      "app": "original",
+      "scenario": "drag",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 59.94921875,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.5900000000000001,
+      "launch_cpu_seconds": 1.3890849166666666,
+      "launch_footprint_mb": 91.15851593017578,
+      "cpu_percent": 13.599391265963972,
+      "render_cpu_percent": 13.570206355334767,
+      "total_cpu_percent": 27.16959762129874,
+      "footprint_mb_end": 109.67432403564453,
+      "footprint_mb_max": 109.67432403564453,
+      "frames_out_of_order": 0,
+      "frames": 316,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 31.666666666666668,
+      "frame_ms_p99": 36.41666666666671,
+      "frame_ms_max": 233.33333333333334,
+      "motion_fps": 50.995158687466386,
+      "hitches": 28,
+      "hitch_ms_per_s": 147.1221086605702
+    },
+    {
+      "folder": "03-drag-port",
+      "app": "port",
+      "scenario": "drag",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 58.21337890625,
+      "cpu_busy": 0.46,
+      "launch_seconds": 0.605,
+      "launch_cpu_seconds": 0.518719125,
+      "launch_footprint_mb": 18.158447265625,
+      "cpu_percent": 4.117636269996337,
+      "render_cpu_percent": 15.116678301849984,
+      "total_cpu_percent": 19.23431457184632,
+      "footprint_mb_end": 29.767959594726562,
+      "footprint_mb_max": 29.783584594726562,
+      "frames_out_of_order": 0,
+      "frames": 343,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 23.166666666666632,
+      "frame_ms_p99": 134.3333333333328,
+      "frame_ms_max": 248.33333333333331,
+      "motion_fps": 52.061725271945356,
+      "hitches": 7,
+      "hitch_ms_per_s": 128.25701998482165
+    },
+    {
+      "folder": "03-idle-original",
+      "app": "original",
+      "scenario": "idle",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 99.22607421875,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.578333,
+      "launch_cpu_seconds": 1.3985094583333333,
+      "launch_footprint_mb": 91.59603881835938,
+      "cpu_percent": 0.861347107172017,
+      "render_cpu_percent": 0.047487144390874786,
+      "total_cpu_percent": 0.9088342515628918,
+      "footprint_mb_end": 102.51807403564453,
+      "footprint_mb_max": 102.61182403564453,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "03-idle-port",
+      "app": "port",
+      "scenario": "idle",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 91.4736328125,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.591666,
+      "launch_cpu_seconds": 0.5214255416666667,
+      "launch_footprint_mb": 18.267845153808594,
+      "cpu_percent": 0.012041049778866008,
+      "render_cpu_percent": 0.013996393917539932,
+      "total_cpu_percent": 0.02603744369640594,
+      "footprint_mb_end": 28.861732482910156,
+      "footprint_mb_max": 28.971107482910156,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "03-scroll-original",
+      "app": "original",
+      "scenario": "scroll",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 83.52197265625,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.5833339999999998,
+      "launch_cpu_seconds": 1.3775867916666664,
+      "launch_footprint_mb": 91.12728881835938,
+      "cpu_percent": 18.57346391756818,
+      "render_cpu_percent": 13.830913234834744,
+      "total_cpu_percent": 32.40437715240292,
+      "footprint_mb_end": 104.64307403564453,
+      "footprint_mb_max": 105.43994903564453,
+      "frames_out_of_order": 0,
+      "frames": 1673,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 23.333333333333336,
+      "frame_ms_p99": 50.0,
+      "frame_ms_max": 250.0,
+      "motion_fps": 54.271193771626294,
+      "hitches": 75,
+      "hitch_ms_per_s": 97.10207612456747
+    },
+    {
+      "folder": "03-scroll-port",
+      "app": "port",
+      "scenario": "scroll",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 73.16845703125,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.6333329999999997,
+      "launch_cpu_seconds": 0.5311300416666667,
+      "launch_footprint_mb": 18.330345153808594,
+      "cpu_percent": 6.032017238079363,
+      "render_cpu_percent": 12.632165194957363,
+      "total_cpu_percent": 18.664182433036725,
+      "footprint_mb_end": 33.439857482910156,
+      "footprint_mb_max": 35.455482482910156,
+      "frames_out_of_order": 0,
+      "frames": 1725,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 31.666666666666668,
+      "frame_ms_p99": 51.666666666666664,
+      "frame_ms_max": 248.33333333333331,
+      "motion_fps": 53.095983173446875,
+      "hitches": 102,
+      "hitch_ms_per_s": 118.35017698661056
+    },
+    {
+      "folder": "03-swipe-original",
+      "app": "original",
+      "scenario": "swipe",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 68.97314453125,
+      "cpu_busy": 0.49,
+      "launch_seconds": 0.598333,
+      "launch_cpu_seconds": 1.3833554166666666,
+      "launch_footprint_mb": 91.75228881835938,
+      "cpu_percent": 22.191780077994014,
+      "render_cpu_percent": 7.011893969565758,
+      "total_cpu_percent": 29.203674047559772,
+      "footprint_mb_end": 109.53369903564453,
+      "footprint_mb_max": 110.33057403564453,
+      "frames_out_of_order": 0,
+      "frames": 526,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 22.916666666666668,
+      "frame_ms_p99": 85.0,
+      "frame_ms_max": 168.33333333333334,
+      "motion_fps": 52.28628230616302,
+      "hitches": 21,
+      "hitch_ms_per_s": 129.05897945659376
+    },
+    {
+      "folder": "03-swipe-port",
+      "app": "port",
+      "scenario": "swipe",
+      "run": 3,
+      "driver_status": 0,
+      "load_average": 83.02001953125,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.5966660000000001,
+      "launch_cpu_seconds": 0.5120012083333333,
+      "launch_footprint_mb": 18.220970153808594,
+      "cpu_percent": 4.1747414392745394,
+      "render_cpu_percent": 8.02198059975846,
+      "total_cpu_percent": 12.196722039033,
+      "footprint_mb_end": 30.658607482910156,
+      "footprint_mb_max": 30.736732482910156,
+      "frames_out_of_order": 0,
+      "frames": 555,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 20.0,
+      "frame_ms_p99": 21.666666666666668,
+      "frame_ms_max": 35.0,
+      "motion_fps": 61.93044448577274,
+      "hitches": 2,
+      "hitch_ms_per_s": 3.161614283057468
+    },
+    {
+      "folder": "04-drag-original",
+      "app": "original",
+      "scenario": "drag",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 70.51171875,
+      "cpu_busy": 0.46,
+      "launch_seconds": 0.566667,
+      "launch_cpu_seconds": 1.3937057499999999,
+      "launch_footprint_mb": 91.37728881835938,
+      "cpu_percent": 13.507277721866938,
+      "render_cpu_percent": 15.63666854496686,
+      "total_cpu_percent": 29.143946266833797,
+      "footprint_mb_end": 109.87747192382812,
+      "footprint_mb_max": 109.87747192382812,
+      "frames_out_of_order": 0,
+      "frames": 304,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 35.0,
+      "frame_ms_p99": 114.49999999999952,
+      "frame_ms_max": 216.66666666666669,
+      "motion_fps": 48.126649076517154,
+      "hitches": 44,
+      "hitch_ms_per_s": 205.01319261213726
+    },
+    {
+      "folder": "04-drag-port",
+      "app": "port",
+      "scenario": "drag",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 49.01416015625,
+      "cpu_busy": 0.47,
+      "launch_seconds": 0.5916670000000002,
+      "launch_cpu_seconds": 0.51337125,
+      "launch_footprint_mb": 18.220947265625,
+      "cpu_percent": 3.9409676793930277,
+      "render_cpu_percent": 16.50675850573884,
+      "total_cpu_percent": 20.44772618513187,
+      "footprint_mb_end": 29.767982482910156,
+      "footprint_mb_max": 29.783607482910156,
+      "frames_out_of_order": 0,
+      "frames": 353,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 21.666666666666668,
+      "frame_ms_p99": 72.40000000000086,
+      "frame_ms_max": 250.0,
+      "motion_fps": 53.68821292775665,
+      "hitches": 7,
+      "hitch_ms_per_s": 109.25221799746515
+    },
+    {
+      "folder": "04-idle-original",
+      "app": "original",
+      "scenario": "idle",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 75.04931640625,
+      "cpu_busy": 0.46,
+      "launch_seconds": 0.55,
+      "launch_cpu_seconds": 1.3833464166666665,
+      "launch_footprint_mb": 91.33041381835938,
+      "cpu_percent": 0.7172203935933905,
+      "render_cpu_percent": 0.020833567811213264,
+      "total_cpu_percent": 0.7380539614046038,
+      "footprint_mb_end": 102.25244903564453,
+      "footprint_mb_max": 102.65869903564453,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "04-idle-port",
+      "app": "port",
+      "scenario": "idle",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 52.2587890625,
+      "cpu_busy": 0.46,
+      "launch_seconds": 0.6000000000000001,
+      "launch_cpu_seconds": 0.5235100833333333,
+      "launch_footprint_mb": 18.220947265625,
+      "cpu_percent": 0.7751621923171687,
+      "render_cpu_percent": 0.0165145437219184,
+      "total_cpu_percent": 0.7916767360390871,
+      "footprint_mb_end": 28.705482482910156,
+      "footprint_mb_max": 29.080482482910156,
+      "frames_out_of_order": 0,
+      "frames": 0,
+      "hitches": 0,
+      "hitch_ms_per_s": null
+    },
+    {
+      "folder": "04-scroll-original",
+      "app": "original",
+      "scenario": "scroll",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 52.54638671875,
+      "cpu_busy": 0.49,
+      "launch_seconds": 0.6066670000000001,
+      "launch_cpu_seconds": 1.4191347499999998,
+      "launch_footprint_mb": 92.01791381835938,
+      "cpu_percent": 17.956269430214974,
+      "render_cpu_percent": 13.674247547927711,
+      "total_cpu_percent": 31.630516978142687,
+      "footprint_mb_end": 105.12747192382812,
+      "footprint_mb_max": 105.90872192382812,
+      "frames_out_of_order": 0,
+      "frames": 1685,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 25.0,
+      "frame_ms_p99": 38.86666666666694,
+      "frame_ms_max": 246.66666666666669,
+      "motion_fps": 55.17655405774163,
+      "hitches": 84,
+      "hitch_ms_per_s": 83.2287289199367
+    },
+    {
+      "folder": "04-scroll-port",
+      "app": "port",
+      "scenario": "scroll",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 48.56787109375,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.5700000000000001,
+      "launch_cpu_seconds": 0.5080166666666667,
+      "launch_footprint_mb": 18.205322265625,
+      "cpu_percent": 6.006999804679183,
+      "render_cpu_percent": 12.796865724572202,
+      "total_cpu_percent": 18.803865529251386,
+      "footprint_mb_end": 33.502357482910156,
+      "footprint_mb_max": 35.721107482910156,
+      "frames_out_of_order": 0,
+      "frames": 1721,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 30.0,
+      "frame_ms_p99": 50.0,
+      "frame_ms_max": 250.0,
+      "motion_fps": 53.03816323385896,
+      "hitches": 99,
+      "hitch_ms_per_s": 118.90698032770047
+    },
+    {
+      "folder": "04-swipe-original",
+      "app": "original",
+      "scenario": "swipe",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 34.35595703125,
+      "cpu_busy": 0.48,
+      "launch_seconds": 0.605,
+      "launch_cpu_seconds": 1.4018812916666665,
+      "launch_footprint_mb": 91.70543670654297,
+      "cpu_percent": 21.973915784885726,
+      "render_cpu_percent": 7.612104512383365,
+      "total_cpu_percent": 29.58602029726909,
+      "footprint_mb_end": 109.51809692382812,
+      "footprint_mb_max": 110.15872192382812,
+      "frames_out_of_order": 0,
+      "frames": 525,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 24.666666666666593,
+      "frame_ms_p99": 85.0,
+      "frame_ms_max": 171.66666666666666,
+      "motion_fps": 52.02312138728324,
+      "hitches": 26,
+      "hitch_ms_per_s": 138.06771263418662
+    },
+    {
+      "folder": "04-swipe-port",
+      "app": "port",
+      "scenario": "swipe",
+      "run": 4,
+      "driver_status": 0,
+      "load_average": 40.9638671875,
+      "cpu_busy": 0.49,
+      "launch_seconds": 0.6166669999999999,
+      "launch_cpu_seconds": 0.5330016666666666,
+      "launch_footprint_mb": 18.095970153808594,
+      "cpu_percent": 4.059178073602912,
+      "render_cpu_percent": 8.580247924325613,
+      "total_cpu_percent": 12.639425997928527,
+      "footprint_mb_end": 30.549232482910156,
+      "footprint_mb_max": 30.549232482910156,
+      "frames_out_of_order": 0,
+      "frames": 557,
+      "frame_ms_p50": 16.666666666666668,
+      "frame_ms_p95": 20.0,
+      "frame_ms_p99": 23.333333333333336,
+      "frame_ms_max": 31.666666666666668,
+      "motion_fps": 61.75166297117517,
+      "hitches": 3,
+      "hitch_ms_per_s": 4.065040650406504
+    }
+  ]
+}

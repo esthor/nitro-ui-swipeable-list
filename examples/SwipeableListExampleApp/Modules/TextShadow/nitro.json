@@ -1,0 +1,12 @@
+{
+  "environment": "bare",
+  "cxxNamespace": ["app", "textshadow"],
+  "apple": {
+    "moduleName": "TextShadow"
+  },
+  "android": {
+    "namespace": ["app", "textshadow"],
+    "cxxLibName": "TextShadow"
+  },
+  "ignorePaths": ["**/node_modules", "**/.build", "**/.swiftpm"]
+}

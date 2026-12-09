@@ -1,0 +1,14 @@
+{
+  "name": "nitro-ui-swipeable-list-workspace",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "examples/*",
+    "examples/*/Modules/*"
+  ],
+  "scripts": {
+    "test": "bun run --filter @esthor/nitro-ui-swipeable-list test",
+    "typecheck": "bun run --filter @esthor/nitro-ui-swipeable-list typecheck"
+  }
+}

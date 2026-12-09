@@ -1,0 +1,13 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": ["swipeablelist"],
+  "apple": {
+    "moduleName": "NitroSwipeableList"
+  },
+  "android": {
+    "namespace": ["swipeablelist"],
+    "cxxLibName": "NitroSwipeableList"
+  },
+  "ignorePaths": ["**/node_modules", "**/.build", "**/.swiftpm"]
+}

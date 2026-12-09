@@ -1,0 +1,3 @@
+[install]
+# The native build resolves the framework's Swift packages from one shared node_modules.
+linker = "hoisted"

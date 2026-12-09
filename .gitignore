@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Framework build settings, wrappers and generated bindings
+.nitro/
+**/nitrogen/generated/
+
+# Builds
+build/
+dist/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.gradle/
+android/build/
+android/app/build/
+local.properties
+
+# Measurement and recording outputs stay local
+bench/results/raw/
+recordings/
+
+# Logs and editor files
+*.log
+.DS_Store
+
+# Python
+__pycache__/

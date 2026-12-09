@@ -1,0 +1,22 @@
+{
+  "name": "swipeablelistexampleapp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "nitro-ui prepare",
+    "start": "nitro-ui start",
+    "ios": "nitro-ui ios",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "nitro-ui-renderer": "0.3.0",
+    "nitro-ui-cli": "0.3.0",
+    "react": "19.3.0",
+    "@esthor/nitro-ui-swipeable-list": "workspace:*",
+    "app-textshadow": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}
