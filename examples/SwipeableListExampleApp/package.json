@@ -12,7 +12,7 @@
     "nitro-ui-renderer": "0.3.0",
     "nitro-ui-cli": "0.3.0",
     "react": "19.3.0",
-    "@esthor/nitro-ui-swipeable-list": "workspace:*",
+    "nitro-ui-swipeable-list": "workspace:*",
     "app-textshadow": "workspace:*"
   },
   "devDependencies": {

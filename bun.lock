@@ -8,10 +8,10 @@
     "examples/SwipeableListExampleApp": {
       "name": "swipeablelistexampleapp",
       "dependencies": {
-        "@esthor/nitro-ui-swipeable-list": "workspace:*",
         "app-textshadow": "workspace:*",
         "nitro-ui-cli": "0.3.0",
         "nitro-ui-renderer": "0.3.0",
+        "nitro-ui-swipeable-list": "workspace:*",
         "react": "19.3.0",
       },
       "devDependencies": {
@@ -28,7 +28,7 @@
       },
     },
     "packages/nitro-ui-swipeable-list": {
-      "name": "@esthor/nitro-ui-swipeable-list",
+      "name": "nitro-ui-swipeable-list",
       "version": "0.1.0",
       "dependencies": {
         "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
@@ -47,8 +47,6 @@
     },
   },
   "packages": {
-    "@esthor/nitro-ui-swipeable-list": ["@esthor/nitro-ui-swipeable-list@workspace:packages/nitro-ui-swipeable-list"],
-
     "@isaacs/nonrecursive-glob-match": ["@isaacs/nonrecursive-glob-match@1.1.0", "", {}, "sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.160.0", "", {}, "sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA=="],
@@ -338,6 +336,8 @@
     "nitro-ui-renderer": ["nitro-ui-renderer@0.3.0", "", { "dependencies": { "@types/react-reconciler": "0.34.1", "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8", "nitro-ui-layout": "0.3.0", "nitro-ui-runtime": "0.3.0", "react": "19.3.0", "react-reconciler": "0.34.0" } }, "sha512-12FmDUAehxJqRpDS/GedThOEi7bPbEHWjJ6Lt/BpFXnBPid69xrjPyf04W1c1FohUvnYdCoKHaNsvdF3Comvjg=="],
 
     "nitro-ui-runtime": ["nitro-ui-runtime@0.3.0", "", { "dependencies": { "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8", "nitro-networking": "0.3.0", "nitro-ui-core": "0.3.0" } }, "sha512-+Sz0dsM21m+blTlVXQ9ccrFWt8S67CLLhcgXs6DXPlsLR+I+eFSukKx4UpmCXRKUctrfMdDXbRsOhwkaFROPvA=="],
+
+    "nitro-ui-swipeable-list": ["nitro-ui-swipeable-list@workspace:packages/nitro-ui-swipeable-list"],
 
     "nitrogen": ["nitrogen@1.0.0-alpha.nightly.137.gd4793c40b8b8", "", { "dependencies": { "chalk": "^5.3.0", "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8", "ts-morph": "^28.0.0", "yargs": "^18.1.0", "zod": "^4.4.3" }, "bin": { "nitrogen": "bin/nitrogen.js" } }, "sha512-U+/MugSAIfM55gzXCFyND9vb2c4FCOWROr/TlYEHE3Bt+55lXmxEFsmK/ohdGL3n7jiDrrWcR2gf7uf55C9eHw=="],
 
