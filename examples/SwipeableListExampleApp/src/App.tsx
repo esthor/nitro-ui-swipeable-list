@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { Text, View, useSafeAreaInsets } from 'nitro-ui-renderer'
-import SwipeableFlatList from '@esthor/nitro-ui-swipeable-list'
+import SwipeableFlatList from 'nitro-ui-swipeable-list'
 import { TextShadow, type TextShadowStyle } from 'app-textshadow'
 import { AlertDialog, usePress, type AlertContent } from './AlertDialog'
 import { dummyData, type DummyDataItem } from './data/dummyData'

@@ -8,7 +8,7 @@
     "examples/*/Modules/*"
   ],
   "scripts": {
-    "test": "bun run --filter @esthor/nitro-ui-swipeable-list test",
-    "typecheck": "bun run --filter @esthor/nitro-ui-swipeable-list typecheck"
+    "test": "bun run --filter nitro-ui-swipeable-list test",
+    "typecheck": "bun run --filter nitro-ui-swipeable-list typecheck"
   }
 }

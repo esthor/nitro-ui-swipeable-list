@@ -1,7 +1,6 @@
 {
-  "name": "@esthor/nitro-ui-swipeable-list",
+  "name": "nitro-ui-swipeable-list",
   "version": "0.1.0",
-  "private": true,
   "description": "A swipeable list with quick actions, gestures and animations, ported 1:1 from react-native-swipeable-list.",
   "keywords": [
     "swipeable",

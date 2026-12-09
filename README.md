@@ -4,7 +4,13 @@ A swipeable list for [NitroUI](https://github.com/margelo/nitro-ui), the framewo
 
 [`bench/RESULTS.md`](bench/RESULTS.md) measures the port on NitroUI 0.3.0 against the original, with the same inbox example and the same scripted touches on one Mac's iOS simulator. While swiping, a run has 2 hitches against the original's 22, and the app holds 31 MB against 110 MB. [`bench/`](bench/README.md) is the benchmark that measured them.
 
-The library isn't published to npm yet.
+## Install
+
+```sh
+npm i nitro-ui-swipeable-list
+```
+
+Version 0.1.0 runs on iOS, with NitroUI 0.3.0 and React 19.3.0. [Its README](packages/nitro-ui-swipeable-list/README.md) shows how to use it and lists its props. [`examples/SwipeableListExampleApp`](examples/SwipeableListExampleApp) is the original's inbox example, ported.
 
 ## License
 
